@@ -1,5 +1,7 @@
 # Mon lit passe-t-il dans ma chambre ?
 
+**[Ouvrir le calculateur en ligne](https://umrkhan51-afk.github.io/swedzo-plan-chambre/)** · Sans installation
+
 Un lit de 160 × 200 cm peut mesurer 175 × 215 cm avec son cadre. Que reste-t-il pour circuler une fois le lit installé ?
 
 Ce calculateur de **Swedzo Meuble** compare deux orientations du lit. Il suppose que la tête de lit touche le mur et que le lit est centré. Pour trouver les dimensions de votre modèle, consultez sa fiche sur [Swedzo Meuble](https://swedzo.fr/) ou demandez les dimensions hors tout si seul le couchage est indiqué.
